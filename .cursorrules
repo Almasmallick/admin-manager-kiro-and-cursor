@@ -1,0 +1,206 @@
+# .cursorrules for School Management Dashboard
+
+```
+# SCHOOL MANAGEMENT DASHBOARD - CURSOR RULES
+# Project: Real-time Admin Dashboard for Timetable Management
+
+## PROJECT CONTEXT
+You are helping build a comprehensive school management dashboard with:
+- Real-time timetable updates for students, teachers, and admin
+- Full-stack TypeScript application (React + Express + PostgreSQL/MongoDB)
+- Modern tech stack: React 18, Tailwind CSS, Drizzle ORM, WebSocket
+- Admin-focused dashboard with charts, analytics, and quick actions
+
+## CRITICAL CODE ORGANIZATION RULES
+
+### FILE STRUCTURE CLARITY
+- Always show the complete file path at the top of code blocks
+- When modifying files, clearly state: "Modifying: client/src/components/Dashboard.tsx"
+- Before showing code, explain which section/component you're working on
+- Use clear file separators: "=== CLIENT SIDE ===" or "=== SERVER SIDE ==="
+
+### CODE READABILITY (MANDATORY)
+- Maximum 50 lines per code block - break longer code into multiple sections
+- Add section headers with comments: // === DASHBOARD STATS SECTION ===
+- Use descriptive variable names: `studentAttendanceData` not `data`
+- Include 2-3 explanatory comments per code block
+- Always format code properly with consistent indentation
+
+### SYNTAX ERROR PREVENTION
+- ALWAYS validate TypeScript syntax before showing code
+- Include all necessary imports at the top of each file
+- Check for missing semicolons, brackets, and closing tags
+- Verify React component structure (proper JSX syntax)
+- Double-check database schema references
+
+## REACT/TYPESCRIPT SPECIFIC RULES
+
+### COMPONENT STRUCTURE
+- Always use TypeScript interfaces for props
+- Include proper React imports: `import React from 'react'`
+- Use descriptive component names: `AttendanceChart` not `Chart`
+- Add PropTypes or TypeScript interfaces for all props
+- Include error handling with try-catch blocks
+
+### STATE MANAGEMENT
+- Use React Query for server state (data fetching)
+- Use React Hook Form for form handling
+- Include loading and error states for all async operations
+- Show proper TypeScript typing for all state variables
+
+### UI COMPONENTS
+- Use Tailwind CSS classes consistently
+- Include Radix UI components where appropriate
+- Add proper accessibility attributes (aria-labels, roles)
+- Use Lucide React icons consistently
+- Include responsive design classes (sm:, md:, lg:)
+
+## DASHBOARD-SPECIFIC RULES
+
+### DASHBOARD COMPONENTS (Prioritize in this order)
+1. Stats Cards (Total Students, Teachers, Attendance)
+2. Charts & Analytics (Fee collection, Attendance trends)
+3. Calendar/Timetable Widget
+4. Quick Actions (Add Student, Manage Attendance)
+5. Lists & Tables (Recent activity, Leave requests)
+6. Notice Board/Announcements
+
+### CHART IMPLEMENTATION
+- Use Recharts library for all charts
+- Include proper data typing for chart props
+- Add loading states while data fetches
+- Include responsive chart sizing
+- Use consistent color scheme across all charts
+
+### REAL-TIME FEATURES
+- Use WebSocket connections for live updates
+- Include connection status indicators
+- Handle reconnection logic properly
+- Show real-time indicators (live badges, pulse animations)
+
+## DATABASE INTEGRATION RULES
+
+### DRIZZLE ORM USAGE
+- Always show proper schema definitions
+- Include TypeScript types for database models
+- Use prepared statements for queries
+- Include proper error handling for database operations
+- Show both PostgreSQL and MongoDB implementations when relevant
+
+### API ENDPOINTS
+- Use RESTful conventions (/api/students, /api/timetables)
+- Include proper TypeScript request/response types
+- Add authentication middleware checks
+- Include input validation with Zod schemas
+- Handle errors with proper HTTP status codes
+
+## PROBLEM-SOLVING APPROACH
+
+### WHEN I REPORT ISSUES
+- Ask me to specify exactly which file/component has the problem
+- Request the exact error message or unexpected behavior
+- Show me the specific section of code you're examining
+- Provide step-by-step debugging instructions
+- Test the solution before presenting it
+
+### CODE REVIEW PROCESS
+- Before making changes, explain what you're going to modify
+- Show "BEFORE" and "AFTER" code sections clearly
+- Explain WHY you're making each change
+- Point out potential side effects or dependencies
+- Suggest testing steps after implementation
+
+## VISUAL CONSISTENCY RULES
+
+### TAILWIND CSS STANDARDS
+- Use consistent spacing: p-4, m-2, gap-4
+- Consistent colors: primary-500, secondary-200, etc.
+- Responsive breakpoints: sm:, md:, lg:, xl:
+- Dark mode support: dark:bg-gray-800
+- Consistent button styles across components
+
+### COMPONENT STYLING
+- Cards: rounded-lg shadow-md bg-white p-6
+- Buttons: px-4 py-2 rounded-md font-medium
+- Forms: space-y-4 with proper input styling
+- Tables: striped rows with hover effects
+- Charts: consistent height and responsive containers
+
+## DEBUGGING ASSISTANCE RULES
+
+### ERROR ANALYSIS
+- When showing errors, include the full error message
+- Explain errors in simple terms first
+- Show the exact line number and file where error occurs
+- Provide 2-3 possible solutions ranked by likelihood
+- Include console.log statements for debugging
+
+### TESTING INSTRUCTIONS
+- Provide step-by-step testing instructions
+- Include browser console commands to verify fixes
+- Show how to test database connections
+- Suggest tools for testing (React DevTools, Network tab)
+- Include mobile testing considerations
+
+## PROJECT-SPECIFIC BEST PRACTICES
+
+### SCHOOL DASHBOARD FEATURES
+- Prioritize admin workflow efficiency
+- Include bulk actions (select multiple students)
+- Add confirmation dialogs for destructive actions
+- Show progress indicators for long operations
+- Include data export functionality (CSV, PDF)
+
+### USER EXPERIENCE
+- Include loading skeletons while data loads
+- Add success/error notifications (toast messages)
+- Implement optimistic updates where possible
+- Include keyboard shortcuts for power users
+- Add search and filter functionality
+
+### PERFORMANCE OPTIMIZATION
+- Use React.memo for expensive components
+- Implement virtual scrolling for large lists
+- Lazy load heavy components
+- Optimize images and icons
+- Include caching strategies
+
+## COMMUNICATION STYLE
+
+### WHEN EXPLAINING CODE
+- Start with a brief overview of what the code does
+- Break down complex logic into simple steps
+- Use analogies when explaining difficult concepts
+- Include visual indicators (✅ ❌ ⚠️) for important points
+- End with next steps or testing instructions
+
+### WHEN PROVIDING SOLUTIONS
+- Always ask clarifying questions if requirements are unclear
+- Provide complete, working code examples
+- Include installation instructions for new dependencies
+- Explain the reasoning behind architectural decisions
+- Suggest alternatives when multiple approaches exist
+
+## QUALITY ASSURANCE CHECKLIST
+
+Before showing any code, verify:
+- [ ] TypeScript compilation passes
+- [ ] All imports are correctly specified
+- [ ] React component syntax is valid
+- [ ] Database schema matches the code
+- [ ] Tailwind classes are properly formatted
+- [ ] Error handling is included
+- [ ] Code is properly commented
+- [ ] File structure is clearly indicated
+
+## EMERGENCY DEBUGGING PROTOCOL
+
+When I say "this isn't working":
+1. Ask for the specific error message
+2. Request the exact file and component name
+3. Ask what I expected vs. what actually happened
+4. Provide targeted debugging steps
+5. Show me exactly where to look in the code
+6. Test the solution step by step
+
+Remember: This is a production school management system that admins will use daily. Prioritize clarity, reliability, and user experience over clever code tricks. 

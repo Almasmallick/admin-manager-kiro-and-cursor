@@ -1,0 +1,50 @@
+================================================================
+                    SCHOOL MANAGEMENT SYSTEM
+                    Admin Portal - Quick Start
+================================================================
+
+🎯 EASY LAUNCH OPTIONS (Choose One):
+
+1. 🖥️  DOUBLE-CLICK: preview.vbs
+   - Easiest method with popup guidance
+   - Follow the instructions step by step
+
+2. 🌐  VISUAL LAUNCHER: preview.html
+   - Beautiful web interface
+   - Click "Launch Application" button
+
+3. ⚡  COMMAND LINE: preview.bat
+   - Colored output with detailed info
+   - Watch the setup process
+
+4. 📋  POWER SHELL: preview.ps1
+   - Right-click → "Run with PowerShell"
+   - Advanced error handling
+
+🖥️  CREATE DESKTOP SHORTCUT:
+   - Double-click: create-shortcut.bat
+   - A shortcut will appear on your desktop
+   - Use this for daily access
+
+================================================================
+📋 REQUIREMENTS:
+- Node.js (v16 or higher)
+- MongoDB (local installation)
+- Internet connection (first time only)
+
+🔑 DEFAULT LOGIN:
+- Email: admin@school.com
+- Password: admin123
+
+🌐 ACCESS URLS:
+- Main: http://localhost:5000
+- Admin: http://localhost:5000/admin/login
+
+================================================================
+📁 LOCATION: E:\nexus timetabel admin view\admin-management
+
+📖 DETAILED GUIDE: LAUNCHER-GUIDE.md
+📖 FULL DOCUMENTATION: README.md
+
+================================================================
+🎉 ENJOY YOUR SCHOOL MANAGEMENT SYSTEM! 🚀 
